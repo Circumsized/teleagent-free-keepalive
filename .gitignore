@@ -1,0 +1,14 @@
+# Runtime data (JWT credentials, logs, state) - NEVER commit
+data/
+# Dependencies
+node_modules/
+# Local debug artifacts
+.start.err
+.t2.log
+*.log
+# Environment
+.env
+
+# 备份文件（.env.bak.* 含旧凭据，绝不入库）
+*.bak
+*.bak.*
